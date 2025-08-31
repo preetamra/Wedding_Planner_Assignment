@@ -6,9 +6,7 @@ This is a mini-prototype of a Wedding Planner mobile application built with Reac
 
 Here is a short demonstration of the app's core features, including user sign-up, checklist management, venue filtering, and the bonus budget and guest list modules.
 
-*(**Note:** Replace the URL below with the link to your own screen recording or GIF)*
-
-![App Demo GIF](https://storage.googleapis.com/gemini-prod/images/05112023_RN_wedding_app_demo_light.gif)
+![App Demo GIF](https://github.com/preetamra/Wedding_Planner_Assignment/blob/main/assets/ScreenRecording_08-31-2025%2010-54-15_1.gif)
 
 ## ✨ Features
 
